@@ -32,4 +32,4 @@
 
 ## Notes
 
-*I add notes here as I learn each topic: what it is, key commands, what broke and how I fixed it.*
+
