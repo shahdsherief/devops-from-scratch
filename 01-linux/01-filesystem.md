@@ -292,18 +292,18 @@ touch original.txt     # recreate the target and the symlink works again
 
 ## Practice Checklist
 
-- [ x] Explain what a filesystem is
-- [ x] Explain the difference between a storage device, a partition and a filesystem
-- [ x] Identify the purpose of the main Linux directories
-- [ x] Explain the difference between `/` and `/root`
-- [ x] Navigate using absolute and relative paths
-- [ x] Use `~`, `.`, `..` and `-` correctly
-- [ x] Identify file types using `ls -l`
-- [ x] Explain hidden files
-- [ x] Explain what an inode stores
-- [ x] Display inode numbers using `ls -i`
-- [ x] Explain the difference between hard links and symbolic links
-- [ x] Create and inspect both types of links
-- [ x] Break a symlink on purpose and fix it
+- [ ] Explain what a filesystem is
+- [ ] Explain the difference between a storage device, a partition and a filesystem
+- [ ] Identify the purpose of the main Linux directories
+- [ ] Explain the difference between `/` and `/root`
+- [ ] Navigate using absolute and relative paths
+- [ ] Use `~`, `.`, `..` and `-` correctly
+- [ ] Identify file types using `ls -l`
+- [ ] Explain hidden files
+- [ ] Explain what an inode stores
+- [ ] Display inode numbers using `ls -i`
+- [ ] Explain the difference between hard links and symbolic links
+- [ ] Create and inspect both types of links
+- [ ] Break a symlink on purpose and fix it
 
 **Goal:** navigate the Linux filesystem, identify file types, understand inode-based file identification, and create and troubleshoot links from the terminal.
