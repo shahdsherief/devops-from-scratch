@@ -2,7 +2,7 @@
 
 ## Topics
 
-- [ ] Filesystem hierarchy, paths, file types, inodes and links
+- [x] [Filesystem hierarchy, paths, file types, inodes and links](./01-filesystem.md)
 - [ ] File management, searching, redirection and pipes
 - [ ] Git basics (first repo)
 - [ ] Users, groups, sudo
