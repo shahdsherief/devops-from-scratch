@@ -22,20 +22,6 @@ This is a **living repo**. I add to it every time I learn something new, mistake
 
 - Started the repo and set up my Linux lab
 
-## 🗺 What I'm Covering
-
-Each topic has its own folder with a `notes.md` (checklist + my notes) and labs.
-
-1. Linux & Bash
-2. Networking
-3. Git & GitHub (advanced)
-4. Python, Web & Nginx
-5. AWS
-6. Security & Monitoring
-7. Docker
-8. CI/CD
-9. Terraform & Kubernetes
-
 ## 🧠 How I Learn
 
 For every topic I follow the same loop:
