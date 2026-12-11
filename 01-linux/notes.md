@@ -3,7 +3,7 @@
 ## Topics
 
 - [x] [Filesystem hierarchy, paths, file types, inodes and links](./01-filesystem.md)
-- [ ] File management, searching, redirection and pipes
+- [x] [File management, searching, redirection and pipes](./02-filemanagement.md)
 - [ ] Git basics (first repo)
 - [ ] Users, groups, sudo
 - [ ] Permissions, ownership, umask, special bits, ACLs
